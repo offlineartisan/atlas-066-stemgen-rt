@@ -1,10 +1,16 @@
 # atlas-066-stemgen-rt
 
-Streaming 44.1 kHz real-time stem-separation plugin
+**Stem balance** · Rebalance four frequency and attack groups.
+
+![Atlas 066 Stem balance CLAP editor with Bass, Voice, Hits and Air controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [sweetspotsoundsystem/stemgen-rt](https://github.com/sweetspotsoundsystem/stemgen-rt) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Streaming 44.1 kHz real-time stem-separation plugin
 
 ## Download (Linux & macOS CLAP)
 
